@@ -1,0 +1,359 @@
+[
+  {
+    "productName": "Cotton T-Shirts",
+    "hsCode": "6109.10.00",
+    "dutyRate": 12.0,
+    "category": "Textiles",
+    "description": "100% cotton casual wear t-shirts"
+  },
+  {
+    "productName": "Leather Handbags",
+    "hsCode": "4202.21.00",
+    "dutyRate": 8.5,
+    "category": "Leather Goods",
+    "description": "Premium leather handbags and purses"
+  },
+  {
+    "productName": "Smartphone Cases",
+    "hsCode": "8517.70.00",
+    "dutyRate": 5.0,
+    "category": "Electronics",
+    "description": "Protective cases for mobile phones"
+  },
+  {
+    "productName": "Wooden Sculptures",
+    "hsCode": "4420.10.00",
+    "dutyRate": 9.0,
+    "category": "Handicrafts",
+    "description": "Hand-carved wooden decorative items"
+  },
+  {
+    "productName": "Basmati Rice",
+    "hsCode": "1006.30.00",
+    "dutyRate": 2.5,
+    "category": "Food Products",
+    "description": "Premium long grain basmati rice"
+  },
+  {
+    "productName": "Turmeric Powder",
+    "hsCode": "0910.30.00",
+    "dutyRate": 3.0,
+    "category": "Spices",
+    "description": "Ground turmeric spice powder"
+  },
+  {
+    "productName": "Silver Jewelry",
+    "hsCode": "7113.11.00",
+    "dutyRate": 15.0,
+    "category": "Jewelry",
+    "description": "Sterling silver ornamental jewelry"
+  },
+  {
+    "productName": "Yoga Mats",
+    "hsCode": "3918.10.00",
+    "dutyRate": 6.5,
+    "category": "Sports Equipment",
+    "description": "Non-slip exercise and yoga mats"
+  },
+  {
+    "productName": "Ceramic Tiles",
+    "hsCode": "6908.10.00",
+    "dutyRate": 10.0,
+    "category": "Building Materials",
+    "description": "Glazed ceramic floor and wall tiles"
+  },
+  {
+    "productName": "Essential Oils",
+    "hsCode": "3301.29.00",
+    "dutyRate": 7.5,
+    "category": "Cosmetics",
+    "description": "Natural essential oils for aromatherapy"
+  },
+  {
+    "productName": "Silk Scarves",
+    "hsCode": "6214.10.00",
+    "dutyRate": 10.5,
+    "category": "Textiles",
+    "description": "Pure silk decorative scarves"
+  },
+  {
+    "productName": "Wireless Earbuds",
+    "hsCode": "8518.30.00",
+    "dutyRate": 6.5,
+    "category": "Electronics",
+    "description": "Bluetooth wireless audio devices"
+  },
+  {
+    "productName": "Hand-woven Rugs",
+    "hsCode": "5702.10.00",
+    "dutyRate": 11.5,
+    "category": "Home Decor",
+    "description": "Traditional hand-woven floor coverings"
+  },
+  {
+    "productName": "Organic Tea",
+    "hsCode": "0902.30.00",
+    "dutyRate": 4.0,
+    "category": "Beverages",
+    "description": "Certified organic black tea leaves"
+  },
+  {
+    "productName": "Marble Statues",
+    "hsCode": "6802.21.00",
+    "dutyRate": 12.0,
+    "category": "Stone Products",
+    "description": "Carved marble decorative statues"
+  },
+  {
+    "productName": "Ayurvedic Medicines",
+    "hsCode": "3003.90.00",
+    "dutyRate": 8.0,
+    "category": "Pharmaceuticals",
+    "description": "Traditional herbal medicine preparations"
+  },
+  {
+    "productName": "Brass Utensils",
+    "hsCode": "7418.19.00",
+    "dutyRate": 9.5,
+    "category": "Kitchenware",
+    "description": "Traditional brass cooking and serving utensils"
+  },
+  {
+    "productName": "Incense Sticks",
+    "hsCode": "3307.41.00",
+    "dutyRate": 5.5,
+    "category": "Fragrance",
+    "description": "Aromatic incense sticks for religious and decorative use"
+  },
+  {
+    "productName": "Cotton Bed Sheets",
+    "hsCode": "6302.21.00",
+    "dutyRate": 11.0,
+    "category": "Home Textiles",
+    "description": "100% cotton bed linens and sheets"
+  },
+  {
+    "productName": "Leather Shoes",
+    "hsCode": "6403.51.00",
+    "dutyRate": 13.5,
+    "category": "Footwear",
+    "description": "Genuine leather formal and casual shoes"
+  },
+  {
+    "productName": "Cashew Nuts",
+    "hsCode": "0801.32.00",
+    "dutyRate": 2.0,
+    "category": "Nuts",
+    "description": "Premium quality processed cashew nuts"
+  },
+  {
+    "productName": "Jute Bags",
+    "hsCode": "6305.10.00",
+    "dutyRate": 8.0,
+    "category": "Eco Products",
+    "description": "Eco-friendly jute shopping bags"
+  },
+  {
+    "productName": "Wooden Furniture",
+    "hsCode": "9403.50.00",
+    "dutyRate": 14.0,
+    "category": "Furniture",
+    "description": "Handcrafted wooden furniture pieces"
+  },
+  {
+    "productName": "Spice Blends",
+    "hsCode": "0910.99.00",
+    "dutyRate": 4.5,
+    "category": "Spices",
+    "description": "Traditional Indian spice mixtures"
+  },
+  {
+    "productName": "Embroidered Fabrics",
+    "hsCode": "5810.10.00",
+    "dutyRate": 13.0,
+    "category": "Textiles",
+    "description": "Hand-embroidered decorative fabrics"
+  },
+  {
+    "productName": "Solar Panels",
+    "hsCode": "8541.40.00",
+    "dutyRate": 7.0,
+    "category": "Renewable Energy",
+    "description": "Photovoltaic solar energy panels"
+  },
+  {
+    "productName": "Herbal Supplements",
+    "hsCode": "2106.90.00",
+    "dutyRate": 6.0,
+    "category": "Health Products",
+    "description": "Natural herbal dietary supplements"
+  },
+  {
+    "productName": "Handicraft Items",
+    "hsCode": "9505.90.00",
+    "dutyRate": 10.0,
+    "category": "Handicrafts",
+    "description": "Traditional Indian handicraft products"
+  },
+  {
+    "productName": "Organic Cotton",
+    "hsCode": "5201.00.00",
+    "dutyRate": 5.0,
+    "category": "Raw Materials",
+    "description": "Certified organic cotton fiber"
+  },
+  {
+    "productName": "Gemstones",
+    "hsCode": "7103.91.00",
+    "dutyRate": 18.0,
+    "category": "Precious Stones",
+    "description": "Semi-precious gemstones and beads"
+  },
+  {
+    "productName": "Bicycle Parts",
+    "hsCode": "8714.99.00",
+    "dutyRate": 8.5,
+    "category": "Automotive",
+    "description": "Bicycle components and accessories"
+  },
+  {
+    "productName": "Coconut Oil",
+    "hsCode": "1513.11.00",
+    "dutyRate": 3.5,
+    "category": "Oils",
+    "description": "Virgin coconut oil for cooking and cosmetics"
+  },
+  {
+    "productName": "Printed Books",
+    "hsCode": "4901.99.00",
+    "dutyRate": 0.0,
+    "category": "Publishing",
+    "description": "Educational and literary printed books"
+  },
+  {
+    "productName": "Musical Instruments",
+    "hsCode": "9207.10.00",
+    "dutyRate": 12.5,
+    "category": "Musical",
+    "description": "Traditional Indian musical instruments"
+  },
+  {
+    "productName": "Pharmaceutical APIs",
+    "hsCode": "2941.90.00",
+    "dutyRate": 4.0,
+    "category": "Pharmaceuticals",
+    "description": "Active pharmaceutical ingredients"
+  },
+  {
+    "productName": "Textile Machinery",
+    "hsCode": "8446.30.00",
+    "dutyRate": 7.5,
+    "category": "Machinery",
+    "description": "Weaving and textile manufacturing equipment"
+  },
+  {
+    "productName": "Frozen Seafood",
+    "hsCode": "0303.89.00",
+    "dutyRate": 5.5,
+    "category": "Seafood",
+    "description": "Frozen fish and marine products"
+  },
+  {
+    "productName": "Leather Wallets",
+    "hsCode": "4202.31.00",
+    "dutyRate": 7.2,
+    "category": "Leather Goods",
+    "description": "Genuine leather wallets and accessories"
+  },
+  {
+    "productName": "Granite Slabs",
+    "hsCode": "6802.93.00",
+    "dutyRate": 15.0,
+    "category": "Stone Products",
+    "description": "Polished granite building stones"
+  },
+  {
+    "productName": "Aluminum Sheets",
+    "hsCode": "7606.12.00",
+    "dutyRate": 10.0,
+    "category": "Metals",
+    "description": "Aluminum alloy sheets and plates"
+  },
+  {
+    "productName": "Plastic Containers",
+    "hsCode": "3923.30.00",
+    "dutyRate": 8.0,
+    "category": "Plastics",
+    "description": "Food-grade plastic storage containers"
+  },
+  {
+    "productName": "Rubber Gloves",
+    "hsCode": "4015.11.00",
+    "dutyRate": 6.0,
+    "category": "Rubber Products",
+    "description": "Medical and industrial rubber gloves"
+  },
+  {
+    "productName": "Glass Bottles",
+    "hsCode": "7010.90.00",
+    "dutyRate": 9.0,
+    "category": "Glass Products",
+    "description": "Glass containers and bottles"
+  },
+  {
+    "productName": "Chemical Dyes",
+    "hsCode": "3204.17.00",
+    "dutyRate": 7.0,
+    "category": "Chemicals",
+    "description": "Synthetic organic coloring matter"
+  },
+  {
+    "productName": "Paper Products",
+    "hsCode": "4823.90.00",
+    "dutyRate": 5.0,
+    "category": "Paper",
+    "description": "Specialty paper and cardboard products"
+  },
+  {
+    "productName": "Steel Pipes",
+    "hsCode": "7306.30.00",
+    "dutyRate": 12.0,
+    "category": "Steel Products",
+    "description": "Welded steel tubes and pipes"
+  },
+  {
+    "productName": "Ceramic Pottery",
+    "hsCode": "6913.10.00",
+    "dutyRate": 11.0,
+    "category": "Ceramics",
+    "description": "Decorative ceramic pottery and figurines"
+  },
+  {
+    "productName": "Optical Lenses",
+    "hsCode": "9001.50.00",
+    "dutyRate": 8.5,
+    "category": "Optics",
+    "description": "Corrective and protective optical lenses"
+  },
+  {
+    "productName": "Perfumes",
+    "hsCode": "3303.00.00",
+    "dutyRate": 16.0,
+    "category": "Cosmetics",
+    "description": "Luxury perfumes and fragrances"
+  },
+  {
+    "productName": "Sports Equipment",
+    "hsCode": "9506.99.00",
+    "dutyRate": 9.5,
+    "category": "Sports",
+    "description": "Various sports and fitness equipment"
+  },
+  {
+    "productName": "Electronic Components",
+    "hsCode": "8542.39.00",
+    "dutyRate": 4.5,
+    "category": "Electronics",
+    "description": "Integrated circuits and microprocessors"
+  }
+]
